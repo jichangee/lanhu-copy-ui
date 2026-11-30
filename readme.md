@@ -6,6 +6,10 @@
 
 ## 安装
 
+[![一键安装到篡改猴](https://img.shields.io/badge/篡改猴-一键安装-00485B?style=for-the-badge&logo=tampermonkey)](https://raw.githubusercontent.com/jichangee/lanhu-copy-ui/main/lanhu-copy-ui.user.js)
+
+已安装并启用 Tampermonkey（篡改猴）后，点击上方按钮，在弹出的脚本安装页确认安装，然后刷新蓝湖 / Figma 页面。若未自动打开安装页，可按下方步骤手动安装。
+
 推荐使用新版 Chrome / Edge，并安装 Tampermonkey。图片复制依赖浏览器的图片剪贴板接口。
 
 1. 在 Chrome 安装并启用 Tampermonkey。
